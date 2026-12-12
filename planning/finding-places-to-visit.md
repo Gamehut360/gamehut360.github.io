@@ -1,11 +1,11 @@
 ---
 layout: page
-title: Finding places and a bed
-permalink: /planning/finding-places-and-a-bed/
+title: Finding places to visit
+permalink: /planning/finding-places-to-visit/
 ---
 
-How I looked for places to go and places to sleep on a motorcycle trip through
-Latin America. This is my experience, not a rulebook.
+How I looked for places worth visiting on a motorcycle trip through Latin America.
+This is my experience, not a rulebook.
 
 ## Why I stopped relying on top-10 lists
 **Own experience (Colombia, July 2026):** my first planning came from "things to do"
@@ -22,12 +22,3 @@ elsewhere.
   **Own experience (2026):** in Colombia, Wikiloc worked poorly for me in practice. Most
   trails cross private land, where the owner charges to pass, and many are poorly
   maintained. I stopped using it later in the trip.
-
-## A bed with a safe place for the bike
-- **Own experience (2026):** the real constraint wasn't price but custody: somewhere the
-  bike and luggage are safe while I'm out hiking or in a museum. That's also why I camped
-  rarely: a tent can't guard the luggage while I'm away.
-- **Own experience (2026):** Booking.com doesn't list every hotel in a town. Google Maps
-  shows more of them, including good ones.
-- **Own experience (2026):** iOverlander was already useful on my first day out of
-  Medellín, but I used it only rarely until I reached Patagonia.
