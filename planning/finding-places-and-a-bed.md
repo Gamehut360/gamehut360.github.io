@@ -22,8 +22,6 @@ elsewhere.
   **Own experience (2026):** in Colombia, Wikiloc worked poorly for me in practice. Most
   trails cross private land, where the owner charges to pass, and many are poorly
   maintained. I stopped using it later in the trip.
-- **Google Maps** helps in two ways. It shows places the lists don't mention. And in remote
-  high areas it has very few entries, so a missing pin doesn't mean a place doesn't exist.
 
 ## A bed with a safe place for the bike
 - **Own experience (2026):** the real constraint wasn't price but custody: somewhere the
