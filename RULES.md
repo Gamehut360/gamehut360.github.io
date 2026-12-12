@@ -23,8 +23,10 @@ These rules apply to everyone who changes this repository: the owner, Claude, Ch
 ## 3. Accuracy
 - Every rule, fee or border requirement carries a "checked" date and a source link.
 - Label what kind of evidence it is:
-  **Official rule** (government source) · **Border report** (dated first-hand experience) ·
-  **Quote** (commercial price/offer) · **Unverified**.
+  **Official rule** (government source) · **Border report** (dated first-hand experience
+  of border procedures) · **Own experience** (dated first-hand observation away from
+  borders, e.g. roads, traffic, police checks) · **Quote** (commercial price/offer) ·
+  **Unverified**.
 - Never invent costs, rules, dates, quotes or experiences. If unsure, write "Unverified".
 - Do not publish security or political-situation assessments. Readers should check current
   official travel advice themselves.
