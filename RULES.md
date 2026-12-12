@@ -52,6 +52,8 @@ These rules apply to everyone who changes this repository: the owner, Claude, Ch
 - Don't rewrite or reformat pages written by someone else unless asked.
 - If two sources disagree, keep both with their dates and say so, rather than silently choosing.
 
-## 7. Licence
-- Proposed: text published under Creative Commons Attribution 4.0 (CC BY 4.0), so others may
-  reuse it with credit. Not yet confirmed by the owner.
+## 7. Licence (decided by the owner, 2026-12-11)
+- **Text**: Creative Commons Attribution 4.0 (CC BY 4.0). Anyone may reuse it, also
+  commercially, with credit to "Fox Without Borders / Yvan Fox" and a link.
+- **Photos and videos**: all rights reserved by Yvan Fox. No reuse without permission.
+- Don't add other people's photos, maps or texts unless their licence allows it; credit them.
