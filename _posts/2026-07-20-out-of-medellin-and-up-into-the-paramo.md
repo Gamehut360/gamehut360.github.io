@@ -15,13 +15,19 @@ came and started chewing the cords of my tent until I chased it away. I left a c
 for the next campers on iOverlander, and later had to replace the broken strap in
 Bucaramanga.
 
-The next day I rode on through Puerto Berrío towards Santander, and Bucaramanga became my
-base for a few days.
+The next day I rode on through Puerto Berrío towards Santander and reached a wild camp
+near Zapatoca only after dark. In the morning the road towards Bucaramanga wound down
+the mountain.
+
+![A road winding down a dry mountainside below Zapatoca]({{ '/assets/images/colombia/road-down-from-zapatoca.jpg' | relative_url }})
+
+Bucaramanga became my base for a few days.
 
 On Monday 20 July, a public holiday, I rode up to the Páramo de Santurbán without my
-luggage. The morning was foggy. My offline map app sent me onto a shortcut that turned
-into mud. I went back to Berlín for lunch at Donde Javis, a good menú del día for about
-20,000 COP, and then followed Google Maps' route towards Vetas, which got me through.
+luggage. The morning was foggy. In Berlín I had lunch at Donde Javis, a good menú del día
+for about 20,000 COP. Afterwards my offline map app, OsmAnd, sent me onto a shortcut
+towards Vetas that turned into mud. I switched to Google Maps, and its route got me
+through.
 
 ![Lunch stop town: a dog on the pavement in Berlín]({{ '/assets/images/colombia/berlin-street.jpg' | relative_url }})
 
