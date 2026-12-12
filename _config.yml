@@ -1,0 +1,25 @@
+# Site settings for GitHub Pages (Jekyll)
+title: Fox Without Borders
+description: >-
+  Overland, off the tourist track, finding out if people are the same everywhere.
+  Vehicle and journey planning notes, border paperwork and trip reports by Yvan Fox.
+author: Yvan Fox
+url: "https://foxwithoutborders.github.io"
+baseurl: ""
+lang: en
+
+theme: minima
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+  - jekyll-feed
+
+header_pages:
+  - about.md
+
+# Files that are rules for AI assistants and the owner, not web pages
+exclude:
+  - RULES.md
+  - AGENTS.md
+  - CLAUDE.md
+  - README.md
