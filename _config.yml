@@ -15,6 +15,8 @@ plugins:
   - jekyll-feed
 
 header_pages:
+  - countries/index.md
+  - planning/index.md
   - about.md
 
 # Files that are rules for AI assistants and the owner, not web pages
