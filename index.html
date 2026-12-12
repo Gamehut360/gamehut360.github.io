@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>openMapper - Simple Map Editor for openOMSI and OMSI 2</title>
+<meta name="description" content="Download openMapper, a simple map editor for openOMSI. Draw roads, place objects, shape the ground, and drive maps in openOMSI with the original OMSI 2 installed.">
+<meta name="keywords" content="openMapper, openOMSI map editor, OMSI 2 map editor, bus simulator map editor, draw roads, place objects, shape ground, Rust, wgpu, Windows">
+<meta name="author" content="Gamehut360">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#2563eb">
+<link rel="canonical" href="https://github.com/Gamehut360/openMapper">
+<meta property="og:type" content="website">
+<meta property="og:title" content="openMapper - Simple Map Editor for openOMSI">
+<meta property="og:description" content="A simple map editor for openOMSI. Draw roads, place objects, shape the ground, and drive the map in openOMSI. Requires the original OMSI 2.">
+<meta property="og:url" content="https://github.com/Gamehut360/openMapper">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="openMapper - Simple Map Editor for openOMSI">
+<meta name="twitter:description" content="Download openMapper for Windows. Draw roads, place objects, shape terrain, and test maps in openOMSI with OMSI 2 installed.">
+</head>
+<body style="margin:0; font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif; background:linear-gradient(180deg,#eef4ff 0%,#f8fafc 38%,#f4f7fb 100%); color:#1f2937; line-height:1.7;">
+<main style="max-width:980px; margin:0 auto; padding:clamp(18px,4vw,40px) 18px 64px; box-sizing:border-box;">
+
+<header style="background:#ffffff; border-radius:22px; padding:clamp(22px,4vw,40px); box-shadow:0 14px 40px rgba(15,23,42,0.10); border:1px solid #e5e7eb;">
+<h1 style="margin:0 0 18px; font-size:clamp(2rem,5vw,3.35rem); line-height:1.12; letter-spacing:-0.035em; color:#0f172a;">🗺️ openMapper - Draw, shape, and drive your maps</h1>
+<p style="margin:0 0 14px; font-size:clamp(1.05rem,2.3vw,1.25rem); color:#334155; max-width:820px;">A simple map editor for openOMSI. Draw roads, place objects, shape the ground, and drive the finished map in openOMSI.</p>
+<p style="margin:0 0 24px; font-size:1rem; color:#475569; max-width:820px;">openMapper gives Windows users a focused place to build bus-simulator maps without a complicated toolchain. Create a road network, add scenery and roadside objects, adjust the terrain, save your work, and test the map in openOMSI. Driving the map in openOMSI requires the original OMSI 2.</p>
+<a href="https://github.com/Gamehut360/openMapper" aria-label="Visit this link to download the application" style="display:inline-block; padding:18px 30px; font-size:1.12rem; font-weight:800; color:#ffffff; text-decoration:none; text-align:center; border-radius:14px; background:linear-gradient(135deg,#f97316 0%,#db2777 45%,#2563eb 100%); box-shadow:0 12px 26px rgba(37,99,235,0.28); border:1px solid rgba(255,255,255,0.25);">Visit this link to download the application.</a>
+</header>
+
+<section style="margin-top:30px; background:#ffffff; border-radius:18px; padding:clamp(20px,4vw,34px); box-shadow:0 10px 30px rgba(15,23,42,0.08); border:1px solid #e5e7eb;">
+<h2 style="margin:0 0 16px; font-size:clamp(1.55rem,3.5vw,2.1rem); line-height:1.2; color:#0f172a; letter-spacing:-0.02em;">🗺️ About openMapper</h2>
+<p style="margin:0 0 16px; color:#374151;">openMapper is a map editor for openOMSI, the open bus-simulator project. It focuses on the parts of map building that matter most to creators: drawing a road network, placing objects, shaping the ground, and preparing the map for a drive test. Instead of asking you to learn a complex 3D suite, openMapper keeps the workflow direct. You choose a tool, work on the map, save your changes, and open the map in openOMSI when you are ready to drive.</p>
+<p style="margin:0 0 16px; color:#374151;">The editor is built with Rust and wgpu, giving it a responsive real-time editing workflow for map creation. It is intended for end users who want a practical editor for openOMSI content. You can start with a small test route, lay out a depot area, build a street network, or expand into a larger map. openMapper does not replace OMSI 2; it helps you prepare and edit maps that you then drive through openOMSI with the original OMSI 2 installed.</p>
+<p style="margin:0; color:#374151;">The project is aimed at bus-simulator creators who want simple map-editing controls. You do not need programming knowledge to use the application. You need a Windows computer, the openMapper download, and an openOMSI setup for testing maps. When you want to drive a finished map in openOMSI, the original OMSI 2 must be available.</p>
+</section>
+
+<section style="margin-top:30px; background:#ffffff; border-radius:18px; padding:clamp(20px,4vw,34px); box-shadow:0 10px 30px rgba(15,23,42,0.08); border:1px solid #e5e7eb;">
+<h2 style="margin:0 0 16px; font-size:clamp(1.55rem,3.5vw,2.1rem); line-height:1.2; color:#0f172a; letter-spacing:-0.02em;">✨ Key Features</h2>
+<ul style="margin:0; padding-left:1.25rem; color:#374151;">
+<li style="margin-bottom:12px;"><strong>Road drawing:</strong> Lay out streets, turns, and connections with tools made for map editing. Build a simple test route first, then extend it into a larger network.</li>
+<li style="margin-bottom:12px;"><strong>Object placement:</strong> Add buildings, stops, signs, scenery, and roadside details to make the map feel complete and usable.</li>
+<li style="margin-bottom:12px;"><strong>Ground shaping:</strong> Raise or lower terrain, create slopes, and adjust the ground around roads so the map looks natural.</li>
+<li style="margin-bottom:12px;"><strong>openOMSI drive test:</strong> Save the map and drive it in openOMSI. The original OMSI 2 is required when you want to test the map in openOMSI.</li>
+<li style="margin-bottom:12px;"><strong>Simple editor workflow:</strong> The application is designed for average computer users, not programmers. Open the editor, choose a map, and start working.</li>
+<li style="margin-bottom:12px;"><strong>Windows-friendly use:</strong> openMapper is made for Windows users who create bus-simulator maps and want a direct editor for openOMSI content.</li>
+<li style="margin-bottom:0;"><strong>Rust and wgpu foundation:</strong> The editor uses a modern rendering setup for smooth real-time editing while you move around the map.</li>
+</ul>
+</section>
+
+<section style="margin-top:30px; background:#ffffff; border-radius:18px; padding:clamp(20px,4vw,34px); box-shadow:0 10px 30px rgba(15,23,42,0.08); border:1px solid #e5e7eb;">
+<h2 style="margin:0 0 16px; font-size:clamp(1.55rem,3.5vw,2.1rem); line-height:1.2; color:#0f172a; letter-spacing:-0.02em;">🚀 Download and Set Up</h2>
+<p style="margin:0 0 16px; color:#374151;"><strong>Visit this link to download the application.</strong></p>
+<p style="margin:0 0 20px; color:#374151;">Use the button below to reach the openMapper download page. Download the latest version available there, save it in a folder you can find easily, and open it when the download finishes. Follow the prompts shown on your screen.</p>
+<a href="https://github.com/Gamehut360/openMapper" aria-label="Visit this link to download the application" style="display:inline-block; padding:18px 30px; font-size:1.12rem; font-weight:800; color:#ffffff; text-decoration:none; text-align:center; border-radius:14px; background:linear-gradient(135deg,#06b6d4 0%,#8b5cf6 50%,#f59e0b 100%); box-shadow:0 12px 26px rgba(139,92,246,0.26); border:1px solid rgba(255,255,255,0.25); margin-bottom:8px;">Visit this link to download the application.</a>
+
+<h3 style="margin:28px 0 12px; font-size:1.3rem; color:#0f172a;">📥 After Download</h3>
+<ol style="margin:0; padding-left:1.35rem; color:#374151;">
+<li style="margin-bottom:12px;">Open the link and download the application from the page.</li>
+<li style="margin-bottom:12px;">Save the download to a folder such as Downloads or a dedicated openMapper folder.</li>
+<li style="margin-bottom:12px;">Locate the downloaded item and open it.</li>
+<li style="margin-bottom:12px;">After openMapper starts, create or open a map and begin editing.</li>
+<li style="margin-bottom:0;">When your map is ready, save it and use your openOMSI setup to test the drive. The original OMSI 2 is required for driving the map in openOMSI.</li>
+</ol>
+</section>
+
+<section style="margin-top:30px; background:#ffffff; border-radius:18px; padding:clamp(20px,4vw,34px); box-shadow:0 10px 30px rgba(15,23,42,0.08); border:1px solid #e5e7eb;">
+<h2 style="margin:0 0 16px; font-size:clamp(1.55rem,3.5vw,2.1rem); line-height:1.2; color:#0f172a; letter-spacing:-0.02em;">🧭 First-Time Map Workflow</h2>
+<p style="margin:0 0 16px; color:#374151;">A clear workflow makes map building easier. Start small and build outward. This helps you catch road gaps, floating objects, and terrain problems before the map grows too large.</p>
+<ol style="margin:0; padding-left:1.35rem; color:#374151;">
+<li style="margin-bottom:12px;"><strong>Start with the ground.</strong> Shape a flat area or gentle slopes where the main route will go.</li>
+<li style="margin-bottom:12px;"><strong>Draw the main roads.</strong> Add the primary streets first, then connect side roads and junctions.</<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>openMapper - Simple Map Editor for openOMSI | Download for Windows</title>
+<meta name="description" content="Download openMapper, a simple map editor for openOMSI. Draw roads, place objects, shape the ground, and drive your finished map in openOMSI. Requires the original OMSI 2.">
+<meta name="keywords" content="openMapper, openOMSI map editor, OMSI 2 map editor, bus simulator map editor, draw roads, place objects, shape ground, map editing tool, Rust, wgpu, Windows map editor">
+<meta name="author" content="Gamehut360">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#2563eb">
+<link rel="canonical" href="https://github.com/Gamehut360/openMapper">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="openMapper">
+<meta property="og:title" content="openMapper - Simple Map Editor for openOMSI">
+<meta property="og:description" content="A simple map editor for openOMSI. Draw roads, place objects, shape the ground, and drive the map in openOMSI. Requires the original OMSI 2.">
+<meta property="og:url" content="https://github.com/Gamehut360/openMapper">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="openMapper - Simple Map Editor for openOMSI">
+<meta name="twitter:description" content="Download openMapper for Windows. Draw roads, place objects, shape terrain, and test your map in openOMSI with the original OMSI 2 installed.">
+</head>
+<body style="margin:0; padding:0; background:linear-gradient(180deg,#eaf2ff 0%,#f7fafc 42%,#f3f6fb 100%); color:#1f2937; font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; line-height:1.7; -webkit-font-smoothing:antialiased;">
+<main style="max-width:1000px; margin:0 auto; padding:clamp(18px,4vw,44px) 18px 70px; box-sizing:border-box;">
+
+<header style="background:#ffffff; border:1px solid #e5e7eb; border-radius:22px; padding:clamp(22px,4vw,44px); box-shadow:0 16px 44px rgba(15,23,42,0.10);">
+<h1 style="margin:0 0 18px; font-size:clamp(2rem,5vw,3.4rem); line-height:1.1; letter-spacing:-0.035em; color:#0f172a; font-weight:800;">🗺️ openMapper - Draw, shape, and drive your maps</h1>
+<p style="margin:0 0 14px; font-size:clamp(1.05rem,2.3vw,1.28rem); color:#334155; max-width:840px;">A simple map editor for openOMSI. Draw roads, place objects, shape the ground, then drive the finished map in openOMSI.</p>
+<p style="margin:0 0 26px; font-size:1rem; color:#475569; max-width:840px;">openMapper is built for bus-simulator map makers who want a direct, uncomplicated editor on Windows. Build a road network, add stops, buildings and scenery, adjust the terrain, and save your work. When you want to drive the map inside openOMSI, the original OMSI 2 is required.</p>
+<a href="https://github.com/Gamehut360/openMapper" aria-label="Visit this link to download the application" style="display:inline-block; padding:18px 32px; font-size:1.12rem; font-weight:800; color:#ffffff; text-decoration:none; text-align:center; border-radius:14px; background:linear-gradient(135deg,#f97316 0%,#db2777 48%,#2563eb 100%); box-shadow:0 14px 28px rgba(37,99,235,0.28); border:1px solid rgba(255,255,255,0.28); letter-spacing:0.01em;">Visit this link to download the application.</a>
+</header>
+
+<section style="margin-top:30px; background:#ffffff; border:1px solid #e5e7eb; border-radius:18px; padding:clamp(20px,4vw,36px); box-shadow:0 10px 30px rgba(15,23,42,0.07);">
+<h2 style="margin:0 0 16px; font-size:clamp(1.55rem,3.5vw,2.15rem); line-height:1.2; letter-spacing:-0.02em; color:#0f172a; font-weight:800;">🗺️ What openMapper Is</h2>
+<p style="margin:0 0 16px; color:#374151;">openMapper is a dedicated map editor for openOMSI content. It focuses on the four jobs that matter most when you build a bus-simulator map: drawing roads, placing objects, shaping the ground, and preparing the map so you can drive it in openOMSI. Instead of learning a large 3D modelling suite, you work inside one tool that is arranged around those four jobs.</p>
+<p style="margin:0 0 16px; color:#374151;">The editor is designed for ordinary computer users. You do not need programming knowledge, and you do not need to manage code, compilers, or developer tools. You download the application from the link on this page, open it, and start editing a map. Every action happens inside the editor window, with the mouse and keyboard.</p>
+<p style="margin:0 0 16px; color:#374151;">The application is built with Rust and wgpu, which gives it a responsive real-time view while you edit. Roads, objects, and terrain update as you work, so you can see the shape of your map as it develops. That immediate view is what makes map building practical: you place something, you look at it, and you adjust it.</p>
+<p style="margin:0; color:#374151;">openMapper does not replace OMSI 2 and does not replace openOMSI. It is the editing stage. openOMSI is the stage where you drive. The original OMSI 2 is required for that driving stage, so keep your existing OMSI 2 installation in place.</p>
+</section>
+
+<section style="margin-top:30px; background:#ffffff; border:1px solid #e5e7eb; border-radius:18px; padding:clamp(20px,4vw,36px); box-shadow:0 10px 30px rgba(15,23,42,0.07);">
+<h2 style="margin:0 0 18px; font-size:clamp(1.55rem,3.5vw,2.15rem); line-height:1.2; letter-spacing:-0.02em; color:#0f172a; font-weight:800;">✨ Key Features</h2>
+<ul style="margin:0; padding-left:1.3rem; color:#374151;">
+<li style="margin-bottom:14px;"><strong>Road drawing tools.</strong> Lay out straight sections, gentle curves, and junctions to build a street network. Start with one main route and branch outward as your map grows.</li>
+<li style="margin-bottom:14px;"><strong>Object placement.</strong> Add bus stops, buildings, signs, fences, trees, and roadside details. Objects give a route its identity and make the map readable from the driver's seat.</li>
+<li style="margin-bottom:14px;"><strong>Ground shaping.</strong> Raise or lower terrain, create slopes and embankments, and fit the ground around your roads so the map does not look flat or unfinished.</li>
+<li style="margin-bottom:14px;"><strong>Drive testing in openOMSI.</strong> Save your map, then load it in openOMSI to drive the route yourself. Driving reveals problems that are hard to spot in the editor, such as tight corners or awkward slopes.</li>
+<li style="margin-bottom:14px;"><strong>Built for simplicity.</strong> The tools are organised around clear map-making tasks rather than technical settings, so a first-time user can make progress in a single session.</li>
+<li style="margin-bottom:14px;"><strong>Real-time editing view.</strong> The Rust and wgpu foundation keeps the editing view responsive while you move around, place objects, and reshape the terrain.</li>
+<li style="margin-bottom:0;"><strong>Windows desktop workflow.</strong> openMapper runs as a desktop application, so your map files and your OMSI 2 content stay on the same machine where you play.</li>
+</ul>
+</section>
+
+<section style="margin-top:30px; background:#ffffff; border:1px solid #e5e7eb; border-radius:18px; padding:clamp(20px,4vw,36px); box-shadow:0 10px 30px rgba(15,23,42,0.07);">
+<h2 style="margin:0 0 16px; font-size:clamp(1.55rem,3.5vw,2.15rem); line-height:1.2; letter-spacing:-0.02em; color:#0f172a; font-weight:800;">🚀 Download openMapper</h2>
+<p style="margin:0 0 16px; color:#374151; font-size:1.05rem;"><strong>Visit this link to download the application.</strong></p>
+<p style="margin:0 0 22px; color:#374151;">Use the button below to reach the openMapper download page. That page is where the application is made available, so it is the single place you need to go. Open the link in your browser, download the application, and keep the downloaded item somewhere you can find again, such as your Downloads folder or a folder you create for openMapper.</p>
+<a href="https://github.com/Gamehut360/openMapper" aria-label="Visit this link to download the application" style="display:inline-block; padding:18px 32px; font-size:1.12rem; font-weight:800; color:#ffffff; text-decoration:none; text-align:center; border-radius:14px; background:linear-gradient(135deg,#06b6d4 0%,#8b5cf6 52%,#f59e0b 100%); box-shadow:0 14px 28px rgba(139,92,246,0.26); border:1px solid rgba(255,255,255,0.28);">Visit this link to download the application.</a>
+<p style="margin:22px 0 0; color:#475569;">Before you start driving a finished map, make sure your OMSI 2 installation is present on the same computer. openOMSI uses the original OMSI 2 for the driving stage, and openMapper is the tool you use to create and edit the map itself.</p>
+</section>
+
+<section style="margin-top:30px; background:#ffffff; border:1px solid #e5e7eb; border-radius:18px; padding:clamp(20px,4vw,36px); box-shadow:0 10px 30px rgba(15,23,42,0.07);">
+<h2 style="margin:0 0 16px; font-size:clamp(1.55rem,3.5vw,2.15rem); line-height:1.2; letter-spacing:-0.02em; color:#0f172a; font-weight:800;">🧭 How to Use openMapper</h2>
+<p style="margin:0 0 18px; color:#374151;">Map building goes smoothly when you work in a sensible order. Shapes first, roads second, details last. That order keeps you from placing scenery on a road you later decide to move.</p>
+<ol style="margin:0; padding-left:1.4rem; color:#374151;">
+<li style="margin-bottom:14px;"><strong>Shape the ground first.</strong> Create the general surface of your map. Keep the main route area reasonably flat, and save the slopes and hills for the edges and background where they will not complicate driving.</li>
+<li style="margin-bottom:14px;"><strong>Draw the main road.</strong> Place your primary street from start to finish. Check that the road runs smoothly and that the route has a clear beginning and end.</li>
+<li style="margin-bottom:14px;"><strong>Add side roads and junctions.</strong> Branch out from the main road. Keep junction angles sensible, because sharp turns are difficult to drive and look wrong from inside a bus.</li>
+<li style="margin-bottom:14px;"><strong>Place bus stops and key objects.</strong> Put stops along the route first, then add buildings and larger scenery. Stops define the rhythm of a route, so place them before you decorate.</li>
+<li style="margin-bottom:14px;"><strong>Add the smaller details.</strong> Signs, fences, trees, and roadside objects fill the gaps. Work along the route in one direction so nothing is missed.</li>
+<li style="margin-bottom:14px;"><strong>Review the map in the editor view.</strong> Move around the whole map and look for gaps in the road, objects sinking into the ground, or terrain that clashes with the road surface.</li>
+<li style="margin-bottom:0;"><strong>Save and drive the map in openOMSI.</strong> Drive the full route yourself. Drive testing is the fastest way to find corners that are too tight, stops that are badly placed, or sections where the scenery looks empty.</li>
+</ol>
+</section>
+
+<section style="margin-top:30px; background:#ffffff; border:1px solid #e5e7eb; border-radius:18px; padding:clamp(20px,4vw,36px); box-shadow:0 10px 30px rgba(15,23,42,0.07);">
+<h2 style="margin:0 0 16px; font-size:clamp(1.55rem,3.5vw,2.15rem); line-height:1.2; letter-spacing:-0.02em; color:#0f172a; font-weight:800;">🛠️ The Three Editing Tools</h2>
+<p style="margin:0 0 18px; color:#374151;">openMapper groups its work into three areas. Knowing what each one is for keeps your map tidy and saves you time.</p>
+<h3 style="margin:0 0 10px; font-size:1.28rem; color:#0f172a;">Roads</h3>
+<p style="margin:0 0 18px; color:#374151;">The road tools build the skeleton of the map. You draw the path a bus will follow, and everything else is placed in relation to that path. Draw roads before you place stops, because a stop only makes sense next to a road that exists.</p>
+<h3 style="margin:0 0 10px; font-size:1.28rem; color:#0f172a;">Objects</h3>
+<p style="margin:0 0 18px; color:#374151;">The object tools add everything that is not road and not ground: stops, buildings, signs, fences, and scenery. Place larger objects first and smaller ones afterwards, so the small details fill the gaps instead of competing for space.</p>
+<h3 style="margin:0 0 10px; font-size:1.28rem; color:#0f172a;">Ground</h3>
+<p style="margin:0 0 18px; color:#374151;">The ground tools shape the terrain. Use them to create flat areas for stops and depots, gentle slopes for embankments, and variation in the background. Ground shaping is easiest to do early, before roads and objects are in place.</p>
+<p style="margin:0; color:#475569;">Working in this order, ground then roads then objects, means each change supports the next one instead of forcing you to redo finished work.</p>
+</section>
+
+<section style="margin-top:30px; background:#ffffff; border:1px solid #e5e7eb; border-radius:18px; padding:clamp(20px,4vw,36px); box-shadow:0 10px 30px rgba(15,23,42,0.07);">
+<h2 style="margin:0 0 16px; font-size:clamp(1.55rem,3.5vw,2.15rem); line-height:1.2; letter-spacing:-0.02em; color:#0f172a; font-weight:800;">💡 Tips for Better Maps</h2>
+<ul style="margin:0; padding-left:1.3rem; color:#374151;">
+<li style="margin-bottom:13px;"><strong>Start small.</strong> A short, complete route with a clear start and end teaches you more than a large unfinished map. Expand once the small version drives well.</li>
+<li style="margin-bottom:13px;"><strong>Keep corners gentle.</strong> Buses are long vehicles. Wide, gradual turns are easier to drive and look more natural than tight angles.</li>
+<li style="margin-bottom:13px;"><strong>Test as you build.</strong> Save and drive the map regularly instead of waiting until the end. Problems are much cheaper to fix early.</li>
+<li style="margin-bottom:13px;"><strong>Give stops space.</strong> Leave room around bus stops so a stopped bus does not block the whole road.</li>
+<li style="margin-bottom:13px;"><strong>Use scenery to guide the eye.</strong> Buildings, trees, and signs help a driver understand where the road is going, especially on bends.</li>
+<li style="margin-bottom:13px;"><strong>Match terrain to roads.</strong> If the ground rises sharply next to a flat road, the map looks artificial. Smooth the transition with the ground tools.</li>
+<li style="margin-bottom:0;"><strong>Save often.</strong> Save your map at natural points: after the road network, after stops, after scenery. Frequent saves mean a mistake never costs you a whole session.</li>
+</ul>
+</section>
+
+<section style="margin-top:30px; background:#ffffff; border:1px solid #e5e7eb; border-radius:18px; padding:clamp(20px,4vw,36px); box-shadow:0 10px 30px rgba(15,23,42,0.07);">
+<h2 style="margin:0 0 16px; font-size:clamp(1.55rem,3.5vw,2.15rem); line-height:1.2; letter-spacing:-0.02em; color:#0f172a; font-weight:800;">🧩 Where openMapper Fits</h2>
+<p style="margin:0 0 16px; color:#374151;">The workflow has three parts. openMapper is where you create and edit. openOMSI is where the map is driven. OMSI 2 is the original simulator content that openOMSI relies on for that driving stage. Keeping those three roles clear makes the whole process easier to follow.</p>
+<p style="margin:0 0 16px; color:#374151;">Because openMapper is a focused editor, it does not try to be a full modelling program, a route timetable tool, or a vehicle editor. It does the map-editing job and hands the result over to openOMSI for testing. That narrow focus is the reason the editor stays approachable for someone who has never built a map before.</p>
+<p style="margin:0; color:#374151;">For creators, that means a shorter path from an idea to a drivable route: shape the land, draw the streets, populate the stops, and drive it. Repeat that loop a few times and the map improves quickly.</p>
+</section>
+
+<section style="margin-top:30px; background:#ffffff; border:1px solid #e5e7eb; border-radius:18px; padding:clamp(20px,4vw,36px); box-shadow:0 10px 30px rgba(15,23,42,0.07);">
+<h2 style="margin:0 0 16px; font-size:clamp(1.55rem,3.5vw,2.15rem); line-height:1.2; letter-spacing:-0.02em; color:#0f172a; font-weight:800;">❓ Common Questions</h2>
+<h3 style="margin:0 0 10px; font-size:1.22rem; color:#0f172a;">Do I need to know how to program?</h3>
+<p style="margin:0 0 18px; color:#374151;">No. openMapper is an application you download and open. Everything is done through the editor interface with a mouse and keyboard.</p>
+<h3 style="margin:0 0 10px; font-size:1.22rem; color:#0f172a;">Do I need OMSI 2 to edit maps?</h3>
+<p style="margin:0 0 18px; color:#374151;">openMapper is the editing tool. The original OMSI 2 is required when you want to drive the map in openOMSI, which is the step where you test your work.</p>
+<h3 style="margin:0 0 10px; font-size:1.22rem; color:#0f172a;">Where do I get openMapper?</h3>
+<p style="margin:0 0 18px; color:#374151;">Visit this link to download the application. The download page linked on this page is the place to get it.</p>
+<h3 style="margin:0 0 10px; font-size:1.22rem; color:#0f172a;">What kind of maps can I build?</h3>
+<p style="margin:0 0 18px; color:#374151;">Bus-simulator maps of any size you are willing to build: a single test route, a depot area, a small town network, or a larger street layout with stops and scenery.</p>
+<h3 style="margin:0 0 10px; font-size:1.22rem; color:#0f172a;">Why does the editor feel responsive while I work?</h3>
+<p style="margin:0 0 0; color:#374151;">openMapper is built with Rust and wgpu, a modern rendering setup that keeps the editing view smooth as you move around and change the map.</p>
+</section>
+
+<section style="margin-top:30px; background:#ffffff; border:1px solid #e5e7eb; border-radius:18px; padding:clamp(20px,4vw,36px); box-shadow:0 10px 30px rgba(15,23,42,0.07);">
+<h2 style="margin:0 0 16px; font-size:clamp(1.55rem,3.5vw,2.15rem); line-height:1.2; letter-spacing:-0.02em; color:#0f172a; font-weight:800;">📥 Get Started</h2>
+<p style="margin:0 0 20px; color:#374151;">You have everything you need to begin. Open the download page, get the application, and start with a small route. Shape the ground, draw one road, add a few stops, save, and drive it in openOMSI.</p>
+<p style="margin:0 0 22px; color:#374151; font-size:1.05rem;"><strong>Visit this link to download the application.</strong></p>
+<a href="https://github.com/Gamehut360/openMapper" aria-label="Visit this link to download the application" style="display:inline-block; padding:18px 32px; font-size:1.12rem; font-weight:800; color:#ffffff; text-decoration:none; text-align:center; border-radius:14px; background:linear-gradient(135deg,#2563eb 0%,#7c3aed 50%,#ec4899 100%); box-shadow:0 14px 28px rgba(37,99,235,0.26); border:1px solid rgba(255,255,255,0.28);">Visit this link to download the application.</a>
+</section>
+
+<footer style="margin-top:34px; padding:22px 6px; text-align:center; color:#64748b; font-size:0.95rem;">
+<p style="margin:0 0 10px;">openMapper · bus-simulator · map-editor · omsi-2 · openomsi · rust · wgpu</p>
+<p style="margin:0;"><a href="https://github.com/Gamehut360/openMapper" style="color:#2563eb; font-weight:700; text-decoration:none;">github.com/Gamehut360/openMapper</a></p>
+</footer>
+
+</main>
+</body>
+</html>
