@@ -24,3 +24,11 @@ dates on each note and confirm with the official source before you travel.
 
 Fox Without Borders is a personal travel project. It has no connection with Médecins Sans
 Frontières / Doctors Without Borders or any other organisation.
+
+## Licence
+
+- **Text** on this site is free to reuse under
+  [Creative Commons Attribution 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/):
+  share and adapt it, also commercially, as long as you credit "Fox Without Borders / Yvan Fox"
+  with a link to this site.
+- **Photos and videos** are © Yvan Fox, all rights reserved. Please ask before using them.
