@@ -41,3 +41,7 @@ Each item says what kind of evidence it is. Rules change: check the source befor
   sounds: I crossed the whole city on my restricted day without being stopped.
 - **Unverified:** whether the restriction is lifted on public holidays. Check the city's
   current schedule.
+
+## Getting around Medellín
+- **Own experience (July 2026):** I used a Cívica card on the metro and on buses
+  (for example to Parque Ecológico La Romera). Fares felt affordable.
